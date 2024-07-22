@@ -5,8 +5,8 @@
   "main": "./src/index.ts",
   "scripts": {
     "server": "nodemon",
-    "build": "npm install && npx tsc",
-    "start": "node ./dist/src/index.js",
+    "build": "node init && npm install && npx tsc",
+    "start": "node init && node ./dist/src/index.js",
     "script": "node -r dotenv/config ./script/script.js"
   },
   "keywords": [],
